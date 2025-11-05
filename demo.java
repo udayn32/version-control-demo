@@ -7,10 +7,10 @@ int z;
 int x;
 int y;
 Scanner scanner=new Scanner(System.in);
-System.out.println("Enter the 1st number"+x);
+System.out.println("Enter the 1st number");
 x=scanner.nextInt();
 
-System.out.println("Enter the 2st number"+y);
+System.out.println("Enter the 2st number");
 y=scanner.nextInt();
 
 z=x+y;
